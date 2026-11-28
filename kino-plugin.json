@@ -1,11 +1,11 @@
 {
   "id": "theme-peak",
   "name": "Peak",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
-  "description": "Peak: un tema azul cobalto real para Kino (azul abisal profundo, acentos azul eléctrico #0062E6 y plata luminoso, foco azul cobalto, héroe enmarcado y riel flotante, logo propio) / A royal cobalt-blue Kino app theme, Paramount+-inspired. Unofficial.",
+  "description": "Peak: un tema azul cobalto real para Kino (azul abisal profundo, acentos azul eléctrico #006EE6 y plata luminoso, foco azul cobalto, héroe enmarcado y riel flotante, logo propio) / A royal cobalt-blue Kino app theme, Paramount+-inspired. Unofficial.",
   "author": "ElCompitaDanny",
   "hosts": [],
   "categories": [
@@ -19,7 +19,7 @@
         "en": "Peak"
       },
       "colors": {
-        "accent": "#0062E6",
+        "accent": "#006EE6",
         "onAccent": "#FFFFFF",
         "background": "#040A18",
         "surface": "#0B1630",
@@ -88,10 +88,10 @@
       "adjustable": {
         "colors.accent": {
           "swatches": [
-            "#0062E6",
+            "#006EE6",
+            "#0A6CE8",
             "#2563EB",
-            "#0066CC",
-            "#0A66C2"
+            "#0066CC"
           ]
         },
         "shape.cardRadius": {
@@ -116,8 +116,8 @@
           "fill": {
             "type": "gradient",
             "colors": [
-              "#2979FF",
-              "#0062E6"
+              "#3B82F6",
+              "#006EE6"
             ],
             "angle": 180
           },
@@ -281,8 +281,8 @@
             "fill": {
               "type": "gradient",
               "colors": [
-                "#2979FF",
-                "#0062E6"
+                "#3B82F6",
+                "#006EE6"
               ],
               "angle": 180
             },
